@@ -6,10 +6,11 @@
     "source": "NASA Scientific Visualization Studio"
   },
   {
-    "filename": "fleet-today-30sec-nostars.mp4",
+    "filename": "fleet_today_30sec_nostars.mp4",
     "title": "Earth Observing Fleet Today (no stars)",
     "page": "https://science.nasa.gov/svs/earth-observing-fleet-now-2/",
-    "source": "NASA Scientific Visualization Studio"
+    "source": "NASA Scientific Visualization Studio",
+    "download_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005067/fleet_today_30sec_nostars.mp4"
   },
   {
     "filename": "fleet_with_gpm_colors_1920x1080_30fps.mp4",
