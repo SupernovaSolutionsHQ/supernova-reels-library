@@ -34,16 +34,18 @@ done, failures = [], []
 for i, item in enumerate(items, 1):
     name = item["filename"]
     try:
-        req = urllib.request.Request(item["page"], headers={"User-Agent": "Mozilla/5.0"})
-        html = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
-        parser = Links(); parser.feed(html)
-        candidates = [urljoin(item["page"], h) for h in parser.hrefs if unquote(urlparse(h).path).endswith("/" + name)]
-        if not candidates:
-            # NASA pages sometimes expose media links in embedded JSON rather than anchors.
-            candidates = [urljoin(item["page"], m.group(1).replace("\\/", "/")) for m in re.finditer(r"""["']([^"']*""" + re.escape(name) + r""")["']""", html)]
-        if not candidates:
-            raise RuntimeError("Exact MP4 link not found on source page")
-        source_url = candidates[0]
+        source_url = item.get("download_url")
+        if not source_url:
+            req = urllib.request.Request(item["page"], headers={"User-Agent": "Mozilla/5.0"})
+            html = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+            parser = Links(); parser.feed(html)
+            candidates = [urljoin(item["page"], h) for h in parser.hrefs if unquote(urlparse(h).path).endswith("/" + name)]
+            if not candidates:
+                # NASA pages sometimes expose media links in embedded JSON rather than anchors.
+                candidates = [urljoin(item["page"], m.group(1).replace("\\/", "/")) for m in re.finditer(r"""["']([^"']*""" + re.escape(name) + r""")["']""", html)]
+            if not candidates:
+                raise RuntimeError("Exact MP4 link not found on source page")
+            source_url = candidates[0]
         raw = RAW / name
         fetch(source_url, raw)
         target = OUT / (Path(name).stem + "_reel.mp4")
