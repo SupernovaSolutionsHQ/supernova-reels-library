@@ -1,0 +1,223 @@
+[
+  {
+    "filename": "current_earth_observing_fleet_1080p.mp4",
+    "title": "Earth Observing Fleet",
+    "page": "https://science.nasa.gov/svs/earth-observing-fleet/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/current_earth_observing_fleet_1080p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030400/a030496/current_earth_observing_fleet_1080p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 715114,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_today_30sec_nostars.mp4",
+    "title": "Earth Observing Fleet Today (no stars)",
+    "page": "https://science.nasa.gov/svs/earth-observing-fleet-now-2/",
+    "source": "NASA Scientific Visualization Studio",
+    "download_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005067/fleet_today_30sec_nostars.mp4",
+    "file": "videos/fleet_today_30sec_nostars_reel.mp4",
+    "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005067/fleet_today_30sec_nostars.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 599824,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_with_gpm_colors_1920x1080_30fps.mp4",
+    "title": "Earth Observing Fleet with GPM",
+    "page": "https://science.nasa.gov/svs/nasa-earth-observing-fleet-including-gpm/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_with_gpm_colors_1920x1080_30fps_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a003900/a003996/fleet_with_gpm_colors_1920x1080_30fps.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 809182,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_with_gpm_allBlue_1920x1080_30fps.mp4",
+    "title": "Earth Observing Fleet with GPM (blue orbit variant)",
+    "page": "https://science.nasa.gov/svs/nasa-earth-observing-fleet-including-gpm/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_with_gpm_allBlue_1920x1080_30fps_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a003900/a003996/fleet_with_gpm_allBlue_1920x1080_30fps.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 810891,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_data_precipitation_720p.mp4",
+    "title": "Satellite data: precipitation",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_data_precipitation_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_data_precipitation_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 1570330,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_data_atmo_chem_720p.mp4",
+    "title": "Satellite data: atmospheric chemistry",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_data_atmo_chem_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_data_atmo_chem_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 1027846,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_data_clouds_a_720p.mp4",
+    "title": "Satellite data: clouds",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_data_clouds_a_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_data_clouds_a_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 1094428,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_data_fires_720p.mp4",
+    "title": "Satellite data: fires",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_data_fires_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_data_fires_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 1010931,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_data_sea_ice_cover_720p.mp4",
+    "title": "Satellite data: sea ice",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_data_sea_ice_cover_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_data_sea_ice_cover_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 1009911,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_data_ozone_720p.mp4",
+    "title": "Satellite data: ozone",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_data_ozone_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_data_ozone_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 1734245,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_wind_720p.mp4",
+    "title": "Satellite data: global wind",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_wind_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_wind_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 915528,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_biosphere_720p.mp4",
+    "title": "Satellite data: biosphere",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_biosphere_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_biosphere_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 888612,
+    "audio": "removed"
+  },
+  {
+    "filename": "fleet_sea_surface_temp_720p.mp4",
+    "title": "Satellite data: sea-surface temperature",
+    "page": "https://science.nasa.gov/svs/the-earth-observing-fleet-by-theme/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/fleet_sea_surface_temp_720p_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030781/fleet_sea_surface_temp_720p.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 873352,
+    "audio": "removed"
+  },
+  {
+    "filename": "4558_final_earth_obs_fleet06_high.mp4",
+    "title": "Satellite Sentinels",
+    "page": "https://science.nasa.gov/svs/satellite-sentinels/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/4558_final_earth_obs_fleet06_high_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012500/a012579/4558_final_earth_obs_fleet06_high.mp4",
+    "duration_seconds": 20.02,
+    "size_bytes": 530484,
+    "audio": "removed"
+  },
+  {
+    "filename": "11214-540-MASTER_high.mp4",
+    "title": "The Network: communications in space",
+    "page": "https://science.nasa.gov/svs/the-network/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/11214-540-MASTER_high_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011400/a011450/11214-540-MASTER_high.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 557412,
+    "audio": "removed"
+  },
+  {
+    "filename": "4180-540-MASTER_high.mp4",
+    "title": "Visualizing Big Data",
+    "page": "https://science.nasa.gov/svs/visualizing-big-data/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/4180-540-MASTER_high_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011600/a011632/4180-540-MASTER_high.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 1155239,
+    "audio": "removed"
+  },
+  {
+    "filename": "G2014-016_LDCM_orbit-540_high.mp4",
+    "title": "Earth Mapper: Landsat orbit",
+    "page": "https://science.nasa.gov/svs/earth-mapper/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/G2014-016_LDCM_orbit-540_high_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011400/a011475/G2014-016_LDCM_orbit-540_high.mp4",
+    "duration_seconds": 20.0,
+    "size_bytes": 637517,
+    "audio": "removed"
+  },
+  {
+    "filename": "360rotation.mp4",
+    "title": "ICESat spacecraft rotation",
+    "page": "https://science.nasa.gov/svs/icesat-spacecraft/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/360rotation_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a010500/a010518/360rotation.mp4",
+    "duration_seconds": 10.0,
+    "size_bytes": 1041496,
+    "audio": "removed"
+  },
+  {
+    "filename": "orbit.mp4",
+    "title": "Solar Dynamics Observatory in orbit",
+    "page": "https://science.nasa.gov/svs/sdo-in-orbit/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/orbit_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a010500/a010539/orbit.mp4",
+    "duration_seconds": 16.67,
+    "size_bytes": 482208,
+    "audio": "removed"
+  },
+  {
+    "filename": "L9_PushAndPassBy_Vertical.mp4",
+    "title": "Landsat 9 satellite flyover (vertical)",
+    "page": "https://science.nasa.gov/svs/landsat-9-3d-visualizations-and-asset-library/",
+    "source": "NASA Scientific Visualization Studio",
+    "file": "videos/L9_PushAndPassBy_Vertical_reel.mp4",
+    "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014800/a014858/L9_PushAndPassBy_Vertical.mp4",
+    "duration_seconds": 16.0,
+    "size_bytes": 943991,
+    "audio": "removed"
+  }
+]
