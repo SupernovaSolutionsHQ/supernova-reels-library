@@ -40,7 +40,7 @@ for i, item in enumerate(items, 1):
         candidates = [urljoin(item["page"], h) for h in parser.hrefs if unquote(urlparse(h).path).endswith("/" + name)]
         if not candidates:
             # NASA pages sometimes expose media links in embedded JSON rather than anchors.
-            candidates = [urljoin(item["page"], m.group(1).replace("\\/", "/")) for m in re.finditer(r'["\\']([^"\\']*' + re.escape(name) + r')["\\']', html)]
+            candidates = [urljoin(item["page"], m.group(1).replace("\\/", "/")) for m in re.finditer(r"""["']([^"']*""" + re.escape(name) + r""")["']""", html)]
         if not candidates:
             raise RuntimeError("Exact MP4 link not found on source page")
         source_url = candidates[0]
